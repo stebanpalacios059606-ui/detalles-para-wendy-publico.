@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#170f24">
+  <meta name="description" content="Un pequeño detalle hecho con mucho cariño para Wendy.">
   <title>Un detalle para Wendy ❤️</title>
   <link rel="stylesheet" href="style.css">
 </head>
@@ -14,20 +15,23 @@
     <div class="heart" aria-hidden="true">♥</div>
     <h1>Para Wendy</h1>
     <p class="intro">Hay personas que hacen más bonito hasta el día más sencillo. Tú eres una de ellas.</p>
-    <button id="openBtn" class="primary">Abrir mi regalo ✨</button>
+    <button id="openBtn" class="primary" type="button">Abrir mi regalo ✨</button>
+
     <section id="gift" class="gift" hidden>
       <div class="divider"><span>♥</span></div>
       <h2>Un pequeño detalle para ti</h2>
       <p class="message">Quiero recordarte lo especial que eres para mí. Gracias por cada sonrisa, cada momento y por llenar mi vida de tantas razones para sonreír.</p>
       <p class="message">No necesito una fecha especial para decirte cuánto te quiero. Hoy simplemente quería regalarte un ratito bonito y recordarte que eres muy importante para mí.</p>
-      <div class="gallery">
-        <figure><img src="imagen1.jpg" alt="Un detalle bonito" onerror="this.parentElement.classList.add('placeholder')"><figcaption>Un recuerdo bonito</figcaption></figure>
-        <figure><img src="imagen2.jpg" alt="Un detalle especial" onerror="this.parentElement.classList.add('placeholder')"><figcaption>Momentos especiales</figcaption></figure>
-        <figure><img src="imagen3.jpg" alt="Un detalle con cariño" onerror="this.parentElement.classList.add('placeholder')"><figcaption>Para sacarte una sonrisa</figcaption></figure>
+
+      <div class="gallery" aria-label="Detalles románticos">
+        <figure><div class="art art-one" aria-hidden="true">♡</div><figcaption>Un recuerdo bonito</figcaption></figure>
+        <figure><div class="art art-two" aria-hidden="true">✿</div><figcaption>Momentos especiales</figcaption></figure>
+        <figure><div class="art art-three" aria-hidden="true">✨</div><figcaption>Para sacarte una sonrisa</figcaption></figure>
       </div>
+
       <div class="music">
-        <span>♫</span><div><strong>Una canción para ti</strong><small>Presiona reproducir</small></div>
-        <audio id="song" controls preload="none"><source src="musica.mp3" type="audio/mpeg">Tu navegador no admite audio.</audio>
+        <span aria-hidden="true">♫</span>
+        <div><strong>Una canción para ti</strong><small>Muy pronto agregaremos nuestra música especial.</small></div>
       </div>
       <p class="signature">Con todo mi cariño, para ti. ❤️</p>
     </section>
