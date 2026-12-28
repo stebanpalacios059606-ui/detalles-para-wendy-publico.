@@ -1,6 +1,6 @@
 *{box-sizing:border-box}
-html{min-height:100%;background:#170f24}
-body{margin:0;min-height:100vh;padding:34px 16px 22px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff7fb;font-family:Georgia,'Times New Roman',serif;background:radial-gradient(ellipse at 50% 0%,#49213f 0,#24152e 45%,#120d1d 100%);overflow-x:hidden}
+html{min-height:100%;background:#000}
+body{margin:0;min-height:100vh;padding:34px 16px 22px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff7fb;font-family:Georgia,'Times New Roman',serif;background:#000;overflow-x:hidden}
 .glow{position:fixed;width:230px;height:230px;border-radius:50%;filter:blur(75px);opacity:.28;pointer-events:none}
 .glow-one{background:#ff69a6;top:5%;left:-100px}.glow-two{background:#a16bff;right:-110px;bottom:8%}
 .card{position:relative;width:min(100%,650px);padding:38px 25px 30px;text-align:center;border:1px solid #ffffff24;border-radius:28px;background:#ffffff0d;box-shadow:0 25px 80px #0006;backdrop-filter:blur(10px)}
@@ -30,7 +30,7 @@ footer{font:12px Arial,sans-serif;color:#c5aabd;margin-top:18px;text-align:cente
 @media(max-width:520px){.card{padding:30px 17px 24px}.gallery{gap:7px}.art{height:100px;font-size:42px}.gallery figcaption{font-size:11px}.message{font-size:16px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;scroll-behavior:auto!important}}
 /* Estrellitas flotando por toda la página */
-.starfield{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}
-.floating-star{position:absolute;bottom:-35px;color:#ffe6a8;opacity:0;font-size:var(--size,16px);text-shadow:0 0 10px #ffd5ef,0 0 22px #ff9bc2;animation:star-rise var(--duration,9s) linear var(--delay,0s) infinite}
+.starfield{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:2}
+.floating-star{position:absolute;bottom:-35px;color:#fff2b8;opacity:0;font-size:var(--size,16px);line-height:1;text-shadow:0 0 8px #fff,0 0 18px #ffb7dc,0 0 28px #ff79bd;animation:star-rise var(--duration,9s) linear var(--delay,0s) infinite}
 @keyframes star-rise{0%{transform:translate3d(0,0,0) rotate(0deg) scale(.55);opacity:0}12%{opacity:.85}75%{opacity:.75}100%{transform:translate3d(var(--drift,35px),-115vh,0) rotate(240deg) scale(1.15);opacity:0}}
-.card,footer{z-index:1}
+.card,footer{z-index:3}.glow{z-index:1}
