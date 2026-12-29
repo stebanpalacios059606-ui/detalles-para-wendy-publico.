@@ -1,7 +1,7 @@
 *{box-sizing:border-box}
 html{min-height:100%;background:#000!important}
-body{margin:0;min-height:100vh;padding:34px 16px 22px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff7fb;font-family:Georgia,'Times New Roman',serif;background-color:#000!important;background-image:radial-gradient(ellipse at 50% 0%,#171020 0%,#08060b 42%,#000 78%)!important;overflow-x:hidden}
-.glow{position:fixed;width:230px;height:230px;border-radius:50%;filter:blur(75px);opacity:.22;pointer-events:none}
+body{margin:0;min-height:100vh;padding:34px 16px 22px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff7fb;font-family:Georgia,'Times New Roman',serif;background:#000!important;background-image:none!important;overflow-x:hidden}
+.glow{position:fixed;width:230px;height:230px;border-radius:50%;filter:blur(75px);opacity:0;pointer-events:none}
 .glow-one{background:#ff69a6;top:5%;left:-100px}.glow-two{background:#a16bff;right:-110px;bottom:8%}
 .card{position:relative;width:min(100%,650px);padding:38px 25px 30px;text-align:center;border:1px solid #ffffff24;border-radius:28px;background:rgba(18,12,22,.88);box-shadow:0 25px 80px #000b;backdrop-filter:blur(10px)}
 .eyebrow{font:11px Arial,sans-serif;letter-spacing:3px;color:#f6b9d3}
