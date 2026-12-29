@@ -1,9 +1,9 @@
 *{box-sizing:border-box}
-html{min-height:100%;background:#000}
-body{margin:0;min-height:100vh;padding:34px 16px 22px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff7fb;font-family:Georgia,'Times New Roman',serif;background:#000;overflow-x:hidden}
-.glow{position:fixed;width:230px;height:230px;border-radius:50%;filter:blur(75px);opacity:.28;pointer-events:none}
+html{min-height:100%;background:#000!important}
+body{margin:0;min-height:100vh;padding:34px 16px 22px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff7fb;font-family:Georgia,'Times New Roman',serif;background-color:#000!important;background-image:radial-gradient(ellipse at 50% 0%,#171020 0%,#08060b 42%,#000 78%)!important;overflow-x:hidden}
+.glow{position:fixed;width:230px;height:230px;border-radius:50%;filter:blur(75px);opacity:.22;pointer-events:none}
 .glow-one{background:#ff69a6;top:5%;left:-100px}.glow-two{background:#a16bff;right:-110px;bottom:8%}
-.card{position:relative;width:min(100%,650px);padding:38px 25px 30px;text-align:center;border:1px solid #ffffff24;border-radius:28px;background:#ffffff0d;box-shadow:0 25px 80px #0006;backdrop-filter:blur(10px)}
+.card{position:relative;width:min(100%,650px);padding:38px 25px 30px;text-align:center;border:1px solid #ffffff24;border-radius:28px;background:rgba(18,12,22,.88);box-shadow:0 25px 80px #000b;backdrop-filter:blur(10px)}
 .eyebrow{font:11px Arial,sans-serif;letter-spacing:3px;color:#f6b9d3}
 .heart{font-size:48px;color:#ff76ad;margin:17px 0 4px;text-shadow:0 0 25px #ff4e9a88;animation:pulse 1.8s infinite}
 h1{font-size:clamp(42px,10vw,64px);font-weight:normal;margin:0 0 14px}
@@ -28,9 +28,9 @@ footer{font:12px Arial,sans-serif;color:#c5aabd;margin-top:18px;text-align:cente
 @keyframes pulse{50%{transform:scale(1.13)}}
 @keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
 @media(max-width:520px){.card{padding:30px 17px 24px}.gallery{gap:7px}.art{height:100px;font-size:42px}.gallery figcaption{font-size:11px}.message{font-size:16px}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;scroll-behavior:auto!important}}
-/* Estrellitas flotando por toda la página */
+/* Campo de estrellas visible sobre el fondo negro */
 .starfield{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:2}
-.floating-star{position:absolute;bottom:-35px;color:#fff2b8;opacity:0;font-size:var(--size,16px);line-height:1;text-shadow:0 0 8px #fff,0 0 18px #ffb7dc,0 0 28px #ff79bd;animation:star-rise var(--duration,9s) linear var(--delay,0s) infinite}
-@keyframes star-rise{0%{transform:translate3d(0,0,0) rotate(0deg) scale(.55);opacity:0}12%{opacity:.85}75%{opacity:.75}100%{transform:translate3d(var(--drift,35px),-115vh,0) rotate(240deg) scale(1.15);opacity:0}}
+.floating-star{position:absolute;bottom:-35px;display:block;color:#fff6c9;opacity:0;font-size:var(--size,18px);line-height:1;text-shadow:0 0 7px #fff,0 0 16px #ffd6ec,0 0 28px #ff79bd;animation:star-rise var(--duration,8s) linear var(--delay,0s) infinite}
+@keyframes star-rise{0%{transform:translate3d(0,0,0) rotate(0deg) scale(.65);opacity:0}10%{opacity:1}70%{opacity:.9}100%{transform:translate3d(var(--drift,35px),-115vh,0) rotate(240deg) scale(1.2);opacity:0}}
 .card,footer{z-index:3}.glow{z-index:1}
+@media(prefers-reduced-motion:reduce){.floating-star{animation:none;opacity:.7;bottom:auto;top:var(--top,35%)}.heart,.gift{animation:none!important}}
